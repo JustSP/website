@@ -100,7 +100,7 @@ export default function Rating({
             style={{
               width: 56,
               background:
-                "linear-gradient(to right, #ffffff, rgba(255,255,255,0))",
+                "linear-gradient(to right, var(--page-background), transparent)",
             }}
           ></div>
           <div
@@ -108,7 +108,7 @@ export default function Rating({
             style={{
               width: 56,
               background:
-                "linear-gradient(to left, #ffffff, rgba(255,255,255,0))",
+                "linear-gradient(to left, var(--page-background), transparent)",
             }}
           ></div>
 

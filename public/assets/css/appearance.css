@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light dark;
+  --page-background: #fff;
+  --slider-dot-background: rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-background: var(--color-noir);
+    --card-background: #292e3d;
+    --slider-dot-background: #a2a9bc;
+    --color-heading: #f3f4f8;
+    --color-whitesmoke: var(--color-nero);
+    --color-gray-100: #292e3d;
+    --color-gray-200: #41485b;
+    --color-gray-300: #646e85;
+    --color-gray-500: #b6bed0;
+  }
+
+  body {
+    background-color: var(--page-background);
+    color: var(--color-gray-500);
+  }
+
+  .bg-white {
+    background-color: var(--card-background);
+  }
+
+  .gr-whitesmoke {
+    background-image: linear-gradient(
+      180deg,
+      var(--color-whitesmoke) 40%,
+      transparent 100%
+    );
+  }
+
+  .text-orange-red {
+    color: #ff806d;
+  }
+
+  .hover\:btn-tra-black:hover {
+    color: var(--color-heading);
+    border-color: var(--color-heading);
+  }
+
+  #header.white-menu .wsmainfull,
+  #header .wsmainfull.scroll {
+    background-color: var(--page-background) !important;
+  }
+
+  #header .scroll .wsmenu-list > li > a.h-link,
+  #header.white-menu .wsmenu-list > li > a.h-link {
+    color: var(--color-heading);
+  }
+
+  #header .wsmenu-list > li > a.h-link:hover {
+    color: #ff806d !important;
+  }
+
+  @media (width < 992px) {
+    #header .wsmobileheader,
+    #header .wsmenu-list {
+      background-color: var(--page-background);
+    }
+
+    #header .wsmenu-list > li > a.h-link {
+      color: var(--color-heading);
+      border-color: var(--color-gray-200);
+    }
+  }
+}

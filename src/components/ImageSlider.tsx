@@ -160,7 +160,7 @@ export default function ImageSlider({
                     style={{
                       width: i === current ? 26 : 10,
                       height: 10,
-                      background: i === current ? "#f83e0f" : "rgba(0,0,0,0.2)",
+                      background: "var(--slider-dot-background)",
                     }}
                   />
                 ))}
